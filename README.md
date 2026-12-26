@@ -36,9 +36,7 @@ Combustion taught me the rule I still sell by: the process doesn't care what the
 ## 🔧 What I Know
 
 - Mechanical engineering, tool and die design and fabrication
-- Industrial automation and systems integration
 - Industrial and product design, DFM and DFA
-- Robotics: mechanisms, actuation, and motion systems
 - CNC machining, fabrication, and rapid prototyping
 - Combustion, burners, and kiln and dryer firing
 - Technical drafting and documentation
@@ -50,7 +48,7 @@ I put Fireball's industrial software and engineering in front of the people who 
 - 🤝 **Sales that starts on the floor.** I learn the process before I talk about the product.
 - 🔍 **Homework first.** By the time I answer you, I've already dug up the figures, the documents, and the project history.
 - 🗣️ **Straight talk.** I write like a peer, ask once, and ask plainly. No fluff, no runaround.
-- ⚡ **Controls and automation, honestly.** I'm not the one writing your PLC logic. I've spent enough years around it to scope the job, talk it through with your controls people, and know when the answer is harder than it looks.
+- ⚡ **Controls, automation, and robotics, honestly.** I'm not the one writing your PLC logic or teaching your robot. I've spent enough years around all of it to scope the job, talk it through with your engineers, and know when the answer is harder than it looks.
 - 🔧 **Engineers in the room.** When it gets technical, I bring the people who built it. One of them happens to be my son.
 
 ## 🖨️ The 3D Printer Man
