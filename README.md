@@ -1,6 +1,6 @@
 # Hi, I'm Jeff Ryan
 
-[![FIREBALL INDUSTRIES](https://img.shields.io/badge/FIREBALL-INDUSTRIES-FF5A00?style=for-the-badge&labelColor=111111)](https://www.fireballz.ai/)
+[![FIREBALL INDUSTRIES](https://img.shields.io/badge/FIREBALL-INDUSTRIES-FF5A00?style=for-the-badge&labelColor=111111)](https://fireballindustries.com)
 ![G-CODE](https://img.shields.io/badge/G--CODE-SINCE%201983-1F6FEB?style=for-the-badge&labelColor=111111)
 ![JOURNEYMAN](https://img.shields.io/badge/JOURNEYMAN-TOOLMAKER-8B949E?style=for-the-badge&labelColor=111111)
 ![BURNERS](https://img.shields.io/badge/BURNERS-INVENTED%20ONE-C1440E?style=for-the-badge&labelColor=111111)
@@ -9,7 +9,7 @@
 
 ### I was writing G-code before most of the people reading this were born. I'm 63, I still have all ten fingers, and I'd like to keep it that way.
 
-**Director of Sales @ [Fireball Industries](https://www.fireballz.ai/)** 🔥. Journeyman Toolmaker. Burner guy. Asphalt guy. Kiln guy. 3D printer guy. Industrial through and through: equipment, machinery, and how things actually get built on a shop floor. When I talk to a plant, I'm not reading off a slide. I've run the iron, I know what downtime costs, and I know the difference between a demo and something that holds up on third shift.
+**Director of Sales @ [Fireball Industries](https://fireballindustries.com)** 🔥. Journeyman Toolmaker. Burner guy. Asphalt guy. Kiln guy. 3D printer guy. Industrial through and through: equipment, machinery, and how things actually get built on a shop floor. When I talk to a plant, I'm not reading off a slide. I've run the iron, I know what downtime costs, and I know the difference between a demo and something that holds up on third shift.
 
 ## ⚙️ Steel Runs in the Family
 
@@ -67,4 +67,4 @@ My son Patrick is the CTO at Fireball. He built most of what I sell, and he set 
 
 ## 📫 Reach Me
 
-[![Fireball Industries](https://img.shields.io/badge/-fireballz.ai-FF5A00?style=flat-square)](https://www.fireballz.ai/)
+[![Fireball Industries](https://img.shields.io/badge/-fireballindustries.com-FF5A00?style=flat-square)](https://fireballindustries.com)
